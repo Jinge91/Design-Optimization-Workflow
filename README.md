@@ -21,7 +21,7 @@ The framework executes a complete "CAD-to-Opt" cycle:
 ## 📂 Key Files
 - **`AutoFlow_2.py`**: The main execution script. This file contains the complete automated optimization loop. 
   - *Usage*: Refer to the internal comments for configuration.
-- **Helper Functions**: Modularized functions (e.g., `Function_BO.py`, `Funciton_autimesh.py`) are included.
+- **Helper Functions**: Modularized functions (e.g., `Function_BO.py`, `Funciton_automesh.py`) are included.
 
 ## 📄 Citation
 If you find this framework useful for your research, please acknowledge the corresponding paper (to be published).
